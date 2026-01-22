@@ -6,17 +6,17 @@
   <style>
     body {
       font-family: Arial, Helvetica, sans-serif;
-      background-color: #f4f6f8;
+      background-color: #f2f4f7;
       margin: 0;
       padding: 0;
     }
 
-    .container {
+    .resume {
       max-width: 900px;
       background: #ffffff;
       margin: 40px auto;
-      padding: 30px 40px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 40px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
     }
 
     h1 {
@@ -25,23 +25,34 @@
       color: #222;
     }
 
-    h2 {
-      margin-top: 30px;
-      font-size: 20px;
-      border-bottom: 2px solid #0077b6;
-      padding-bottom: 5px;
-      color: #0077b6;
-    }
-
-    .title {
+    .role {
       font-size: 18px;
       color: #555;
-      margin-bottom: 20px;
+      margin-bottom: 10px;
     }
 
-    .section p {
-      line-height: 1.6;
+    .contact {
+      font-size: 14px;
+      color: #444;
+      margin-bottom: 25px;
+    }
+
+    .contact span {
+      display: inline-block;
+      margin-right: 20px;
+    }
+
+    h2 {
+      font-size: 20px;
+      color: #0077b6;
+      border-bottom: 2px solid #0077b6;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    p {
       color: #333;
+      line-height: 1.6;
     }
 
     ul {
@@ -57,79 +68,125 @@
       background: #e7f3ff;
       color: #004b87;
       padding: 6px 10px;
-      margin: 5px;
+      margin: 6px 6px 0 0;
       border-radius: 4px;
       font-size: 14px;
     }
 
-    .contact {
-      margin-top: 20px;
-      font-size: 14px;
-      color: #444;
+    .section {
+      margin-top: 15px;
     }
 
-    .contact strong {
-      display: inline-block;
-      width: 70px;
+    .job-title {
+      font-weight: bold;
+      color: #222;
+    }
+
+    .company {
+      font-style: italic;
+      color: #555;
+      font-size: 14px;
     }
 
     footer {
       text-align: center;
-      margin-top: 30px;
+      margin-top: 40px;
       font-size: 13px;
       color: #777;
     }
   </style>
 </head>
+
 <body>
 
-  <div class="container">
-    <h1>Sushmitha P</h1>
-    <div class="title">Web Developer</div>
+<div class="resume">
 
-    <div class="section">
-      <h2>Profile</h2>
-      <p>
-        Web Developer with nearly 1 year of experience in frontend and backend development.
-        Skilled in HTML, CSS, JavaScript, Java, Spring Boot, Node.js, and MySQL.
-        Passionate about building responsive, user-friendly, and scalable web applications.
-      </p>
-    </div>
-
-    <div class="section">
-      <h2>Skills</h2>
-      <div class="skills">
-        <span>HTML</span>
-        <span>CSS</span>
-        <span>JavaScript</span>
-        <span>Java</span>
-        <span>Spring Boot</span>
-        <span>Node.js</span>
-        <span>MySQL</span>
-      </div>
-    </div>
-
-    <div class="section">
-      <h2>Projects</h2>
-      <ul>
-        <li><strong>Face Detection Based on Age and Gender:</strong> Achieved 98% accuracy using image processing and machine learning techniques.</li>
-        <li><strong>Customer Product Details System:</strong> Developed a system to display product details and user ratings for informed purchase decisions.</li>
-      </ul>
-    </div>
-
-    <div class="section">
-      <h2>Contact</h2>
-      <div class="contact">
-        <p><strong>Email:</strong> sushmithasush214@gmail.com</p>
-        <p><strong>GitHub:</strong> github.com/sush214</p>
-        <p><strong>Location:</strong> Hassan, Karnataka</p>
-      </div>
-    </div>
-
-    <footer>
-      © 2026 Sushmitha P | Web Developer
-    </footer>
+  <!-- HEADER -->
+  <h1>Sushmitha P</h1>
+  <div class="role">Web Developer</div>
+  <div class="contact">
+    <span>Email: sushmithasush214@gmail.com</span>
+    <span>Phone: +91 9353303972</span><br>
+    <span>GitHub: github.com/sush214</span>
+    <span>Portfolio: sush214.github.io/sushmitha-portfolio</span>
   </div>
+
+  <!-- PROFILE -->
+  <h2>Profile</h2>
+  <p>
+    Web Developer with nearly 1 year of hands-on experience in frontend and backend development.
+    Proficient in HTML, CSS, JavaScript, Java, Spring Boot, Node.js, and MySQL.
+    Passionate about building responsive, scalable, and user-friendly web applications.
+  </p>
+
+  <!-- SKILLS -->
+  <h2>Technical Skills</h2>
+  <div class="skills section">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Java</span>
+    <span>Spring Boot</span>
+    <span>Node.js</span>
+    <span>MySQL</span>
+    <span>Servlets</span>
+    <span>Hibernate</span>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <h2>Work Experience</h2>
+  <div class="section">
+    <div class="job-title">Web Developer</div>
+    <div class="company">Vedarsh Holidays Venture LLP | 2025 – Present</div>
+    <ul>
+      <li>Designed and developed a responsive tourism website using HTML, CSS, and JavaScript.</li>
+      <li>Integrated interactive UI components such as sliders, galleries, and tab sections.</li>
+      <li>Handled backend integration for booking and contact forms using PHP and MySQL.</li>
+      <li>Designed and maintained relational databases for customer inquiries and bookings.</li>
+    </ul>
+  </div>
+
+  <!-- PROJECTS -->
+  <h2>Projects</h2>
+  <div class="section">
+    <ul>
+      <li>
+        <strong>Face Detection Based on Age and Gender:</strong>
+        Developed a machine learning system achieving 98% accuracy using image processing techniques.
+      </li>
+      <li>
+        <strong>Customer Product Details System:</strong>
+        Built a system displaying product details and user ratings to support informed purchase decisions.
+      </li>
+    </ul>
+  </div>
+
+  <!-- EDUCATION -->
+  <h2>Education</h2>
+  <div class="section">
+    <p>
+      <strong>Bachelor of Engineering – Computer Science</strong><br>
+      KR Pete Krishna Government Engineering College (VTU University)<br>
+      2020 – 2024 | GPA: 8.4 / 10
+    </p>
+  </div>
+
+  <!-- CERTIFICATIONS -->
+  <h2>Certifications</h2>
+  <div class="section">
+    <ul>
+      <li>Java Full Stack Certification</li>
+      <li>Full Stack Web Development Certification</li>
+      <li>TCS NQT Certification</li>
+    </ul>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Sushmitha P | Web Developer
+  </footer>
+
+</div>
 
 </body>
 </html>
